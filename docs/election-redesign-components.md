@@ -1157,7 +1157,10 @@ its own when a page has no data for it. That is how it is built. Things that cam
 - **No FAQ, so no FAQ markup.** The redesign dropped the FAQ block from the position template.
   `buildPositionPageSchemas` used to keep emitting a `FAQPage` JSON-LD built from the race anyway,
   which Google treats as markup that does not match the page; it now emits only the position and
-  breadcrumb schemas. If an FAQ block is ever put back, `FAQBlockSection` emits its own schema.
+  breadcrumb schemas. The live Position template (`globalTemplate_position`) has no FAQ block as of
+  2026-12-15. If one is put back, revisit this: `FAQBlockSection` builds its markup from the block's
+  Studio FAQ collection, not from the race-built items `buildPositionSectionOverrides` still passes
+  to `component_faqBlock`, so those items would show with no markup.
 - **Every sentence is editable in Studio and has a default in code.** The block is on the live
   Position template with none of the new fields filled, so `POSITION_CONTENT_DEFAULTS` in the
   schema file is what every page shows until an editor changes a field. The branded CTA carries
