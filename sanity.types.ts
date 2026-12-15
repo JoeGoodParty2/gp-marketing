@@ -1611,6 +1611,7 @@ export type Component_demoRequestBlock = {
 		_key: string;
 	}>;
 	field_backgroundVariant?: 'cream' | 'midnight';
+	field_variant?: 'demo' | 'talkToExpert';
 	componentSettings?: ComponentSettings;
 };
 
@@ -11003,6 +11004,7 @@ export type GoodpartyOrg_homeQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -35724,6 +35726,7 @@ export type Experiment_variantsByExperimentIdQueryResult = Array<{
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -60446,6 +60449,7 @@ export type ActiveVariantsByPageIdQueryResult = Array<{
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -85167,6 +85171,7 @@ export type ActiveVariantsByExperimentIdQueryResult = Array<{
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -109891,6 +109896,7 @@ export type GoodpartyOrg_allArticlesQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -134653,6 +134659,7 @@ export type CategoriesQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -159443,6 +159450,7 @@ export type TopicsQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -186293,6 +186301,7 @@ export type GoodpartyOrg_contactQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -211020,6 +211029,7 @@ export type GoodpartyOrg_landingPagesAndPolicyQueryResult =
 								_key: string;
 							}>;
 							field_backgroundVariant?: 'cream' | 'midnight';
+							field_variant?: 'demo' | 'talkToExpert';
 							componentSettings: ComponentSettings | null;
 					  }
 					| {
@@ -235758,6 +235768,7 @@ export type GoodpartyOrg_electionsQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -260484,6 +260495,7 @@ export type GoodpartyOrg_candidatesQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -285210,6 +285222,7 @@ export type GoodpartyOrg_profileQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -309936,6 +309949,7 @@ export type GoodpartyOrg_allComponentsQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -340891,6 +340905,7 @@ export type GlobalElectionTemplateQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {
@@ -365643,6 +365658,7 @@ export type CustomElectionTemplateByIdQueryResult = {
 						_key: string;
 					}>;
 					field_backgroundVariant?: 'cream' | 'midnight';
+					field_variant?: 'demo' | 'talkToExpert';
 					componentSettings: ComponentSettings | null;
 			  }
 			| {

@@ -9139,6 +9139,23 @@
           },
           "optional": true
         },
+        "field_variant": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "demo"
+              },
+              {
+                "type": "string",
+                "value": "talkToExpert"
+              }
+            ]
+          },
+          "optional": true
+        },
         "componentSettings": {
           "type": "objectAttribute",
           "value": {

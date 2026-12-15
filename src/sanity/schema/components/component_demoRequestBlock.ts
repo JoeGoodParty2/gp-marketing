@@ -54,6 +54,21 @@ export const component_demoRequestBlock = {
 			initialValue: 'cream',
 		},
 		{
+			title: 'Form variant',
+			name: 'field_variant',
+			description:
+				'Picks which qualifier service and HubSpot form the block submits to. The addresses live in server environment variables, not in content.',
+			type: 'string',
+			options: {
+				list: [
+					{ title: 'Demo request', value: 'demo' },
+					{ title: 'Talk to an expert', value: 'talkToExpert' },
+				],
+				layout: 'radio',
+			},
+			initialValue: 'demo',
+		},
+		{
 			title: 'Settings',
 			name: 'componentSettings',
 			type: 'componentSettings',
