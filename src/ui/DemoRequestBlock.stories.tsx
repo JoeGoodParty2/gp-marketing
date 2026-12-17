@@ -38,7 +38,7 @@ export const Midnight: Story = {
 export const TalkToExpert: Story = {
 	args: {
 		...Default.args,
-		variant: 'talkToExpert',
+		mode: 'talkToExpert',
 	},
 };
 

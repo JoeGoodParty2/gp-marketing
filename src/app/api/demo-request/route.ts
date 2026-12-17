@@ -2,7 +2,7 @@ import { type NextRequest, NextResponse } from 'next/server';
 
 // The qualifier's address is fixed here on purpose. It used to be a Sanity field, which
 // would have let any Studio account point the browser's PII POST at an arbitrary host.
-// Content can only choose between fixed variants (field_variant). Each variant's address is fixed
+// Content can only choose between fixed modes (field_mode). Each service's address is fixed
 // here, with an optional server env override, so no deploy setting is needed.
 const QUALIFIER_URL = process.env['DEMO_QUALIFIER_URL'] ?? 'https://demo-qualifier-production.up.railway.app/qualify';
 
